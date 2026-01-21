@@ -1,0 +1,12 @@
+
+# 📄 requirements.txt
+
+```txt
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+nltk
+tqdm
+streamlit
